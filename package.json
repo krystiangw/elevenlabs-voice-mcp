@@ -1,0 +1,39 @@
+{
+  "name": "elevenlabs-voice-mcp",
+  "version": "0.1.0",
+  "description": "An MCP server that gives Claude a voice via the ElevenLabs text-to-speech API.",
+  "type": "module",
+  "bin": {
+    "elevenlabs-voice-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "elevenlabs",
+    "text-to-speech",
+    "claude",
+    "ai-agents"
+  ],
+  "author": "Krystian Gwizdała",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
