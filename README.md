@@ -60,6 +60,10 @@ Then just ask Claude: *"list the ElevenLabs voices"* or *"say 'cześć, świecie
 - Override the default voice/model with `ELEVENLABS_VOICE_ID` / `ELEVENLABS_MODEL_ID`,
   or per call via the tool arguments.
 
+## Author
+
+Built by Krystian Gwizdała of [One Good Engineer](https://onegoodengineer.pl/en/chatgpt-claude-integrations/), a studio that builds MCP servers and AI assistant integrations.
+
 ## License
 
 MIT
